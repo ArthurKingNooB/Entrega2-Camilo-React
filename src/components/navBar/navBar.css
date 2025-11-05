@@ -1,0 +1,43 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #282c34;
+    padding: 15px 20px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    color: white;
+    text-decoration: none;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.categories {
+    display: flex;
+    gap: 25px;
+}
+
+.category-link, .active-category {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.category-link:hover {
+    color: #61dafb;
+}
+
+.active-category {
+    color: #61dafb;
+    font-weight: bold;
+    border-bottom: 2px solid #61dafb;
+    padding-bottom: 3px;
+}
+
+.cart-widget {
+    font-size: 1.2em;
+}
